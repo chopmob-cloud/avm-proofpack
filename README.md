@@ -287,3 +287,11 @@ Falcon-1024 verifier follows the Falcon specification and the
 [algorand/falcon](https://github.com/algorand/falcon) C reference semantics.
 Each is cited at its point of use in the source. avm-proofpack is a clean-room
 implementation and contains no go-algorand or Falcon-reference code.
+
+## Related
+
+<!-- related:begin -->
+- [`avm-proofpack-ts`](https://github.com/chopmob-cloud/avm-proofpack-ts): the TypeScript port, byte-for-byte compatible on mainnet data
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts built on these proofs
+- [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): application-effect proofs over Algorand and Voi inner transactions
+<!-- related:end -->
