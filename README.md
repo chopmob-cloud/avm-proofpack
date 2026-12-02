@@ -291,7 +291,14 @@ implementation and contains no go-algorand or Falcon-reference code.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **algorand** category — [browse the algorand category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aalgorand).
+
 - [`avm-proofpack-ts`](https://github.com/chopmob-cloud/avm-proofpack-ts): the TypeScript port, byte-for-byte compatible on mainnet data
 - [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts built on these proofs
 - [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): application-effect proofs over Algorand and Voi inner transactions
+- [`avm-ac2`](https://github.com/chopmob-cloud/avm-ac2): AC2 consent bound to an avm-mesh settlement: proof of who authorised a transaction, on Algorand and Voi
+- [`avm-algo-voi-bridge`](https://github.com/chopmob-cloud/avm-algo-voi-bridge): Algorand to VOI Mainnet Bridge
+- [`avm-algovoi-falcon`](https://github.com/chopmob-cloud/avm-algovoi-falcon): Falcon-1024 (FIPS 206) keys and Algorand post-quantum accounts
+- [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): Algorand ↔ Hedera treasury-model bridge relayer
+- [`avm-voi-algo-bridge`](https://github.com/chopmob-cloud/avm-voi-algo-bridge): VOI to Algorand Mainnet Bridge
 <!-- related:end -->
